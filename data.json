@@ -8,8 +8,8 @@
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 50,
-      "normal": 40
+      "legendary": 1200,
+      "normal": 720
     },
     "completed": false,
     "isExpansion": false
@@ -18,19 +18,64 @@
     "id": "resistance_comms",
     "name": {
       "es": "Comunicaciones de Resistencia",
-      "en": "Resistance Comms"
+      "en": "Resistance Communications"
     },
-    "type": "construction",
+    "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 75,
-      "normal": 60
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "mag_weapons",
+    "id": "alien_biotech",
+    "name": {
+      "es": "Biotecnología Alienígena",
+      "en": "Alien Biotech"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "hybrid_materials",
+    "name": {
+      "es": "Materiales Híbridos",
+      "en": "Hybrid Materials"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 1200,
+      "normal": 720
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "psionics",
+    "name": {
+      "es": "Psiónica",
+      "en": "Psionics"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "magnetic_weapons",
     "name": {
       "es": "Armas Magnéticas",
       "en": "Magnetic Weapons"
@@ -40,8 +85,414 @@
       "modular_weapons"
     ],
     "cost": {
-      "legendary": 125,
-      "normal": 100
+      "legendary": 15000,
+      "normal": 6500
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "gauss_weapons",
+    "name": {
+      "es": "Armas Gauss",
+      "en": "Gauss Weapons"
+    },
+    "type": "research",
+    "requirements": [
+      "magnetic_weapons"
+    ],
+    "cost": {
+      "legendary": 8000,
+      "normal": 3840
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plated_armor",
+    "name": {
+      "es": "Armadura Chapada",
+      "en": "Plated Armor"
+    },
+    "type": "research",
+    "requirements": [
+      "hybrid_materials"
+    ],
+    "cost": {
+      "legendary": 15000,
+      "normal": 7200
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "elerium",
+    "name": {
+      "es": "Elerio",
+      "en": "Elerium"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 10000,
+      "normal": 5000
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "powered_armor",
+    "name": {
+      "es": "Armadura Motorizada",
+      "en": "Powered Armor"
+    },
+    "type": "research",
+    "requirements": [
+      "elerium"
+    ],
+    "cost": {
+      "legendary": 27000,
+      "normal": 9000
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_rifle",
+    "name": {
+      "es": "Rifle de Plasma",
+      "en": "Plasma Rifle"
+    },
+    "type": "research",
+    "requirements": [
+      "elerium"
+    ],
+    "cost": {
+      "legendary": 25000,
+      "normal": 8000
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "heavy_plasma",
+    "name": {
+      "es": "Plasma Pesado",
+      "en": "Heavy Plasma"
+    },
+    "type": "research",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legendary": 10000,
+      "normal": 4000
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_sniper",
+    "name": {
+      "es": "Francotirador de Plasma",
+      "en": "Plasma Sniper"
+    },
+    "type": "research",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legendary": 13000,
+      "normal": 4500
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "storm_gun",
+    "name": {
+      "es": "Arma de Tormenta",
+      "en": "Storm Gun"
+    },
+    "type": "research",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legendary": 7000,
+      "normal": 2000
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "beam_cannon",
+    "name": {
+      "es": "Cañón de Rayos",
+      "en": "Beam Cannon"
+    },
+    "type": "research",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_lance",
+    "name": {
+      "es": "Lanza de Plasma",
+      "en": "Plasma Lance"
+    },
+    "type": "research",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": true
+  },
+  {
+    "id": "sectoid_autopsy",
+    "name": {
+      "es": "Autopsia de Sectoide",
+      "en": "Sectoid Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "viper_autopsy",
+    "name": {
+      "es": "Autopsia de Víbora",
+      "en": "Viper Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "muton_autopsy",
+    "name": {
+      "es": "Autopsia de Muton",
+      "en": "Muton Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "berserker_autopsy",
+    "name": {
+      "es": "Autopsia de Berserker",
+      "en": "Berserker Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "archon_autopsy",
+    "name": {
+      "es": "Autopsia de Arconte",
+      "en": "Archon Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "advent_trooper_autopsy",
+    "name": {
+      "es": "Autopsia de Soldado ADVENT",
+      "en": "ADVENT Trooper Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "advent_officer_autopsy",
+    "name": {
+      "es": "Autopsia de Oficial ADVENT",
+      "en": "ADVENT Officer Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "advent_mec_breakdown",
+    "name": {
+      "es": "Análisis de MEC ADVENT",
+      "en": "ADVENT MEC Breakdown"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "faceless_autopsy",
+    "name": {
+      "es": "Autopsia de Metamorfo",
+      "en": "Faceless Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "chryssalid_autopsy",
+    "name": {
+      "es": "Autopsia de Chryssalid",
+      "en": "Chryssalid Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "andromedon_autopsy",
+    "name": {
+      "es": "Autopsia de Andromedon",
+      "en": "Andromedon Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "gatekeeper_autopsy",
+    "name": {
+      "es": "Autopsia de Guardián",
+      "en": "Gatekeeper Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "sectopod_breakdown",
+    "name": {
+      "es": "Análisis de Sectópodo",
+      "en": "Sectopod Breakdown"
+    },
+    "type": "research",
+    "requirements": [
+      "alien_biotech"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "resistance_radio",
+    "name": {
+      "es": "Radio de Resistencia",
+      "en": "Resistance Radio"
+    },
+    "type": "construction",
+    "requirements": [
+      "resistance_comms"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
@@ -49,14 +500,76 @@
   {
     "id": "guerrilla_tactics",
     "name": {
-      "es": "Tácticas de Guerrilla",
+      "es": "Escuela de Tácticas de Guerrilla",
       "en": "Guerrilla Tactics School"
     },
     "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 100,
-      "normal": 75
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "proving_ground",
+    "name": {
+      "es": "Campo de Pruebas",
+      "en": "Proving Ground"
+    },
+    "type": "construction",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "psi_lab",
+    "name": {
+      "es": "Laboratorio Psiónico",
+      "en": "Psi Lab"
+    },
+    "type": "construction",
+    "requirements": [
+      "psionics"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "shadow_chamber",
+    "name": {
+      "es": "Cámara de Sombras",
+      "en": "Shadow Chamber"
+    },
+    "type": "construction",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "defense_matrix",
+    "name": {
+      "es": "Matriz de Defensa",
+      "en": "Defense Matrix"
+    },
+    "type": "construction",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
@@ -72,40 +585,127 @@
       "guerrilla_tactics"
     ],
     "cost": {
-      "legendary": 50,
-      "normal": 50
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "plasma_rifle",
+    "id": "squad_size_2",
     "name": {
-      "es": "Rifle de Plasma",
-      "en": "Plasma Rifle"
+      "es": "Tamaño de Escuadrón II",
+      "en": "Squad Size II"
+    },
+    "type": "upgrade",
+    "requirements": [
+      "squad_size_1"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "mag_rifle",
+    "name": {
+      "es": "Rifle Magnético",
+      "en": "Mag Rifle"
     },
     "type": "engineering",
     "requirements": [
-      "mag_weapons"
+      "magnetic_weapons"
     ],
     "cost": {
-      "legendary": 150,
-      "normal": 120
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "experimental_armor",
+    "id": "mag_cannon",
     "name": {
-      "es": "Armadura Experimental",
-      "en": "Experimental Armor"
+      "es": "Cañón Magnético",
+      "en": "Mag Cannon"
     },
-    "type": "experimental",
-    "requirements": [],
+    "type": "engineering",
+    "requirements": [
+      "magnetic_weapons"
+    ],
     "cost": {
-      "legendary": 100,
-      "normal": 80
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "mag_shotgun",
+    "name": {
+      "es": "Escopeta Magnética",
+      "en": "Mag Shotgun"
+    },
+    "type": "engineering",
+    "requirements": [
+      "magnetic_weapons"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "predator_armor",
+    "name": {
+      "es": "Armadura Depredadora",
+      "en": "Predator Armor"
+    },
+    "type": "engineering",
+    "requirements": [
+      "plated_armor"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "wraith_armor",
+    "name": {
+      "es": "Armadura Espectral",
+      "en": "Wraith Armor"
+    },
+    "type": "engineering",
+    "requirements": [
+      "powered_armor"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "war_armor",
+    "name": {
+      "es": "Armadura de Guerra",
+      "en": "W.A.R. Armor"
+    },
+    "type": "engineering",
+    "requirements": [
+      "powered_armor"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": false
@@ -118,11 +718,224 @@
     },
     "type": "proving_ground",
     "requirements": [
-      "experimental_armor"
+      "proving_ground"
     ],
     "cost": {
-      "legendary": 125,
-      "normal": 100
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "exo_suit",
+    "name": {
+      "es": "Exotraje",
+      "en": "E.X.O. Suit"
+    },
+    "type": "proving_ground",
+    "requirements": [
+      "proving_ground"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_grenade",
+    "name": {
+      "es": "Granada Experimental",
+      "en": "Experimental Grenade"
+    },
+    "type": "experimental",
+    "requirements": [
+      "proving_ground"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_ammo",
+    "name": {
+      "es": "Munición Experimental",
+      "en": "Experimental Ammo"
+    },
+    "type": "experimental",
+    "requirements": [
+      "proving_ground"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_armor",
+    "name": {
+      "es": "Armadura Experimental",
+      "en": "Experimental Armor"
+    },
+    "type": "experimental",
+    "requirements": [
+      "proving_ground"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_weapon",
+    "name": {
+      "es": "Arma Experimental",
+      "en": "Experimental Weapon"
+    },
+    "type": "experimental",
+    "requirements": [
+      "proving_ground"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "blacksite_vial",
+    "name": {
+      "es": "Vial del Sitio Negro",
+      "en": "Blacksite Vial"
+    },
+    "type": "research",
+    "requirements": [
+      "shadow_chamber"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "codex_brain",
+    "name": {
+      "es": "Cerebro de Códex",
+      "en": "Codex Brain"
+    },
+    "type": "research",
+    "requirements": [
+      "shadow_chamber"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "psionic_gate",
+    "name": {
+      "es": "Portal Psiónico",
+      "en": "Psionic Gate"
+    },
+    "type": "research",
+    "requirements": [
+      "shadow_chamber"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "avatar_autopsy",
+    "name": {
+      "es": "Autopsia de Avatar",
+      "en": "Avatar Autopsy"
+    },
+    "type": "research",
+    "requirements": [
+      "shadow_chamber"
+    ],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_weapons_dlc",
+    "name": {
+      "es": "Armas Experimentales",
+      "en": "Experimental Weapons"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": true
+  },
+  {
+    "id": "assassin_weapons",
+    "name": {
+      "es": "Armas del Asesino",
+      "en": "Assassin Weapons"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": true
+  },
+  {
+    "id": "hunter_weapons",
+    "name": {
+      "es": "Armas del Cazador",
+      "en": "Hunter Weapons"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
+    },
+    "completed": false,
+    "isExpansion": true
+  },
+  {
+    "id": "warlock_weapons",
+    "name": {
+      "es": "Armas del Brujo",
+      "en": "Warlock Weapons"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 0,
+      "normal": 0
     },
     "completed": false,
     "isExpansion": true
