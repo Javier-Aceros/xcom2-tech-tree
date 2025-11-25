@@ -1,0 +1,130 @@
+[
+  {
+    "id": "modular_weapons",
+    "name": {
+      "es": "Armas Modulares",
+      "en": "Modular Weapons"
+    },
+    "type": "research",
+    "requirements": [],
+    "cost": {
+      "legendary": 50,
+      "normal": 40
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "resistance_comms",
+    "name": {
+      "es": "Comunicaciones de Resistencia",
+      "en": "Resistance Comms"
+    },
+    "type": "construction",
+    "requirements": [],
+    "cost": {
+      "legendary": 75,
+      "normal": 60
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "mag_weapons",
+    "name": {
+      "es": "Armas Magnéticas",
+      "en": "Magnetic Weapons"
+    },
+    "type": "research",
+    "requirements": [
+      "modular_weapons"
+    ],
+    "cost": {
+      "legendary": 125,
+      "normal": 100
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "guerrilla_tactics",
+    "name": {
+      "es": "Tácticas de Guerrilla",
+      "en": "Guerrilla Tactics School"
+    },
+    "type": "construction",
+    "requirements": [],
+    "cost": {
+      "legendary": 100,
+      "normal": 75
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "squad_size_1",
+    "name": {
+      "es": "Tamaño de Escuadrón I",
+      "en": "Squad Size I"
+    },
+    "type": "upgrade",
+    "requirements": [
+      "guerrilla_tactics"
+    ],
+    "cost": {
+      "legendary": 50,
+      "normal": 50
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_rifle",
+    "name": {
+      "es": "Rifle de Plasma",
+      "en": "Plasma Rifle"
+    },
+    "type": "engineering",
+    "requirements": [
+      "mag_weapons"
+    ],
+    "cost": {
+      "legendary": 150,
+      "normal": 120
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "experimental_armor",
+    "name": {
+      "es": "Armadura Experimental",
+      "en": "Experimental Armor"
+    },
+    "type": "experimental",
+    "requirements": [],
+    "cost": {
+      "legendary": 100,
+      "normal": 80
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "spider_suit",
+    "name": {
+      "es": "Traje Araña",
+      "en": "Spider Suit"
+    },
+    "type": "proving_ground",
+    "requirements": [
+      "experimental_armor"
+    ],
+    "cost": {
+      "legendary": 125,
+      "normal": 100
+    },
+    "completed": false,
+    "isExpansion": true
+  }
+]

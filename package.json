@@ -1,0 +1,22 @@
+{
+  "name": "xcom2-tech-tree",
+  "version": "1.0.0",
+  "description": "Technology tree manager for XCOM 2",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "start": "npm run build && npm run server"
+  },
+  "dependencies": {
+    "echarts": "^5.5.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.11"
+  }
+}
