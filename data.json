@@ -2,14 +2,24 @@
   {
     "id": "modular_weapons",
     "name": {
-      "es": "Armas Modulares",
-      "en": "Modular Weapons"
+      "es": "Armas modulares",
+      "en": "Modular weapons"
     },
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 1200,
-      "normal": 720
+      "legend": [
+        {
+          "type": "days",
+          "amount": 5
+        }
+      ],
+      "other": [
+        {
+          "type": "days",
+          "amount": 3
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -17,14 +27,14 @@
   {
     "id": "resistance_comms",
     "name": {
-      "es": "Comunicaciones de Resistencia",
-      "en": "Resistance Communications"
+      "es": "Comunicaciones de resistencia",
+      "en": "Resistance communications"
     },
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -32,14 +42,14 @@
   {
     "id": "alien_biotech",
     "name": {
-      "es": "Biotecnología Alienígena",
-      "en": "Alien Biotech"
+      "es": "Biotecnología alienígena",
+      "en": "Alien biotech"
     },
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -47,14 +57,24 @@
   {
     "id": "hybrid_materials",
     "name": {
-      "es": "Materiales Híbridos",
-      "en": "Hybrid Materials"
+      "es": "Materiales híbridos",
+      "en": "Hybrid materials"
     },
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 1200,
-      "normal": 720
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 1200
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 720
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -68,8 +88,8 @@
     "type": "research",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -77,16 +97,26 @@
   {
     "id": "magnetic_weapons",
     "name": {
-      "es": "Armas Magnéticas",
-      "en": "Magnetic Weapons"
+      "es": "Armas magnéticas",
+      "en": "Magnetic weapons"
     },
     "type": "research",
     "requirements": [
       "modular_weapons"
     ],
     "cost": {
-      "legendary": 15000,
-      "normal": 6500
+      "legend": [
+        {
+          "type": "days",
+          "amount": 62
+        }
+      ],
+      "other": [
+        {
+          "type": "days",
+          "amount": 27
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -94,16 +124,26 @@
   {
     "id": "gauss_weapons",
     "name": {
-      "es": "Armas Gauss",
-      "en": "Gauss Weapons"
+      "es": "Armas gauss",
+      "en": "Gauss weapons"
     },
     "type": "research",
     "requirements": [
       "magnetic_weapons"
     ],
     "cost": {
-      "legendary": 8000,
-      "normal": 3840
+      "legend": [
+        {
+          "type": "days",
+          "amount": 33
+        }
+      ],
+      "other": [
+        {
+          "type": "days",
+          "amount": 16
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -111,16 +151,26 @@
   {
     "id": "plated_armor",
     "name": {
-      "es": "Armadura Chapada",
-      "en": "Plated Armor"
+      "es": "Armadura chapada",
+      "en": "Plated armor"
     },
     "type": "research",
     "requirements": [
       "hybrid_materials"
     ],
     "cost": {
-      "legendary": 15000,
-      "normal": 7200
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 15000
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 7200
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -128,14 +178,17 @@
   {
     "id": "elerium",
     "name": {
-      "es": "Elerio",
-      "en": "Elerium"
+      "es": "Elerio (requisitos opcionales)",
+      "en": "Elerium (optional requirements)"
     },
     "type": "research",
-    "requirements": [],
+    "requirements": [
+      "gauss_weapons",
+      "plated_armor"
+    ],
     "cost": {
-      "legendary": 10000,
-      "normal": 5000
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -143,16 +196,42 @@
   {
     "id": "powered_armor",
     "name": {
-      "es": "Armadura Motorizada",
-      "en": "Powered Armor"
+      "es": "Powered_armor",
+      "en": "Powered armor"
     },
     "type": "research",
     "requirements": [
       "elerium"
     ],
     "cost": {
-      "legendary": 27000,
-      "normal": 9000
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 30
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "days",
+          "amount": 113
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 20
+        },
+        {
+          "type": "elerium",
+          "amount": 5
+        },
+        {
+          "type": "days",
+          "amount": 38
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -160,50 +239,144 @@
   {
     "id": "plasma_rifle",
     "name": {
-      "es": "Rifle de Plasma",
-      "en": "Plasma Rifle"
+      "es": "Rifle de plasma",
+      "en": "Plasma rifle"
     },
     "type": "research",
     "requirements": [
       "elerium"
     ],
     "cost": {
-      "legendary": 25000,
-      "normal": 8000
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 15
+        },
+        {
+          "type": "elerium",
+          "amount": 15
+        },
+        {
+          "type": "days",
+          "amount": 104
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 10
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "days",
+          "amount": 33
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "heavy_plasma",
+    "id": "plasma_rifle_weapon",
     "name": {
-      "es": "Plasma Pesado",
-      "en": "Heavy Plasma"
+      "es": "Plasma_rifle_weapon",
+      "en": "Plasma rifle weapon (once)"
     },
-    "type": "research",
+    "type": "engineering",
     "requirements": [
       "plasma_rifle"
     ],
     "cost": {
-      "legendary": 10000,
-      "normal": 4000
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 500
+        },
+        {
+          "type": "elerium",
+          "amount": 60
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 50
+        },
+        {
+          "type": "engineers",
+          "amount": 3
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 250
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 20
+        },
+        {
+          "type": "engineers",
+          "amount": 3
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "plasma_sniper",
+    "id": "beam_pistol",
     "name": {
-      "es": "Francotirador de Plasma",
-      "en": "Plasma Sniper"
+      "es": "Beam_pistol",
+      "en": "Beam pistol (once)"
     },
-    "type": "research",
+    "type": "engineering",
     "requirements": [
       "plasma_rifle"
     ],
     "cost": {
-      "legendary": 13000,
-      "normal": 4500
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 150
+        },
+        {
+          "type": "elerium",
+          "amount": 25
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 25
+        },
+        {
+          "type": "engineers",
+          "amount": 3
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 125
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 3
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -211,16 +384,34 @@
   {
     "id": "storm_gun",
     "name": {
-      "es": "Arma de Tormenta",
-      "en": "Storm Gun"
+      "es": "Arma de tormenta",
+      "en": "Storm gun"
     },
     "type": "research",
     "requirements": [
       "plasma_rifle"
     ],
     "cost": {
-      "legendary": 7000,
-      "normal": 2000
+      "legend": [
+        {
+          "type": "alien_alloys",
+          "amount": 20
+        },
+        {
+          "type": "days",
+          "amount": 29
+        }
+      ],
+      "other": [
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "days",
+          "amount": 8
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -228,16 +419,42 @@
   {
     "id": "beam_cannon",
     "name": {
-      "es": "Cañón de Rayos",
-      "en": "Beam Cannon"
+      "es": "Cañón de rayos",
+      "en": "Beam cannon"
     },
     "type": "research",
     "requirements": [
       "plasma_rifle"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "days",
+          "amount": 42
+        }
+      ],
+      "other": [
+        {
+          "type": "elerium",
+          "amount": 5
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        },
+        {
+          "type": "days",
+          "amount": 17
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -245,16 +462,42 @@
   {
     "id": "plasma_lance",
     "name": {
-      "es": "Lanza de Plasma",
-      "en": "Plasma Lance"
+      "es": "Lanza de plasma",
+      "en": "Plasma lance"
     },
     "type": "research",
     "requirements": [
       "plasma_rifle"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "days",
+          "amount": 54
+        }
+      ],
+      "other": [
+        {
+          "type": "elerium",
+          "amount": 5
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        },
+        {
+          "type": "days",
+          "amount": 19
+        }
+      ]
     },
     "completed": false,
     "isExpansion": true
@@ -262,16 +505,34 @@
   {
     "id": "sectoid_autopsy",
     "name": {
-      "es": "Autopsia de Sectoide",
-      "en": "Sectoid Autopsy"
+      "es": "Autopsia de sectoide",
+      "en": "Sectoid autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -279,16 +540,34 @@
   {
     "id": "viper_autopsy",
     "name": {
-      "es": "Autopsia de Víbora",
-      "en": "Viper Autopsy"
+      "es": "Autopsia de víbora",
+      "en": "Viper autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -296,16 +575,34 @@
   {
     "id": "muton_autopsy",
     "name": {
-      "es": "Autopsia de Muton",
-      "en": "Muton Autopsy"
+      "es": "Autopsia de muton",
+      "en": "Muton autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -313,16 +610,34 @@
   {
     "id": "berserker_autopsy",
     "name": {
-      "es": "Autopsia de Berserker",
-      "en": "Berserker Autopsy"
+      "es": "Autopsia de berserker",
+      "en": "Berserker autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -330,16 +645,34 @@
   {
     "id": "archon_autopsy",
     "name": {
-      "es": "Autopsia de Arconte",
-      "en": "Archon Autopsy"
+      "es": "Autopsia de arconte",
+      "en": "Archon autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -347,16 +680,34 @@
   {
     "id": "advent_trooper_autopsy",
     "name": {
-      "es": "Autopsia de Soldado ADVENT",
-      "en": "ADVENT Trooper Autopsy"
+      "es": "Autopsia de soldado advent",
+      "en": "Advent trooper autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -364,16 +715,34 @@
   {
     "id": "advent_officer_autopsy",
     "name": {
-      "es": "Autopsia de Oficial ADVENT",
-      "en": "ADVENT Officer Autopsy"
+      "es": "Autopsia de oficial advent",
+      "en": "Advent officer autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -381,16 +750,34 @@
   {
     "id": "advent_mec_breakdown",
     "name": {
-      "es": "Análisis de MEC ADVENT",
-      "en": "ADVENT MEC Breakdown"
+      "es": "Análisis de mec advent",
+      "en": "Advent mec breakdown"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -398,16 +785,34 @@
   {
     "id": "faceless_autopsy",
     "name": {
-      "es": "Autopsia de Metamorfo",
-      "en": "Faceless Autopsy"
+      "es": "Autopsia de metamorfo",
+      "en": "Faceless autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -415,16 +820,34 @@
   {
     "id": "chryssalid_autopsy",
     "name": {
-      "es": "Autopsia de Chryssalid",
-      "en": "Chryssalid Autopsy"
+      "es": "Autopsia de chryssalid",
+      "en": "Chryssalid autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -432,16 +855,34 @@
   {
     "id": "andromedon_autopsy",
     "name": {
-      "es": "Autopsia de Andromedon",
-      "en": "Andromedon Autopsy"
+      "es": "Autopsia de andromedon",
+      "en": "Andromedon autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -449,16 +890,34 @@
   {
     "id": "gatekeeper_autopsy",
     "name": {
-      "es": "Autopsia de Guardián",
-      "en": "Gatekeeper Autopsy"
+      "es": "Autopsia de guardián",
+      "en": "Gatekeeper autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -466,16 +925,34 @@
   {
     "id": "sectopod_breakdown",
     "name": {
-      "es": "Análisis de Sectópodo",
-      "en": "Sectopod Breakdown"
+      "es": "Análisis de sectópodo",
+      "en": "Sectopod breakdown"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "alien_biotech"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
@@ -483,16 +960,16 @@
   {
     "id": "resistance_radio",
     "name": {
-      "es": "Radio de Resistencia",
-      "en": "Resistance Radio"
+      "es": "Radio de resistencia",
+      "en": "Resistance radio"
     },
     "type": "construction",
     "requirements": [
       "resistance_comms"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -500,14 +977,14 @@
   {
     "id": "guerrilla_tactics",
     "name": {
-      "es": "Escuela de Tácticas de Guerrilla",
-      "en": "Guerrilla Tactics School"
+      "es": "Escuela de tácticas de guerrilla",
+      "en": "Guerrilla tactics school"
     },
     "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -515,14 +992,14 @@
   {
     "id": "proving_ground",
     "name": {
-      "es": "Campo de Pruebas",
-      "en": "Proving Ground"
+      "es": "Campo de pruebas",
+      "en": "Proving ground"
     },
     "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -530,16 +1007,16 @@
   {
     "id": "psi_lab",
     "name": {
-      "es": "Laboratorio Psiónico",
-      "en": "Psi Lab"
+      "es": "Laboratorio psiónico",
+      "en": "Psi lab"
     },
     "type": "construction",
     "requirements": [
       "psionics"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -547,14 +1024,14 @@
   {
     "id": "shadow_chamber",
     "name": {
-      "es": "Cámara de Sombras",
-      "en": "Shadow Chamber"
+      "es": "Cámara de sombras",
+      "en": "Shadow chamber"
     },
     "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -562,14 +1039,14 @@
   {
     "id": "defense_matrix",
     "name": {
-      "es": "Matriz de Defensa",
-      "en": "Defense Matrix"
+      "es": "Matriz de defensa",
+      "en": "Defense matrix"
     },
     "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -577,16 +1054,16 @@
   {
     "id": "squad_size_1",
     "name": {
-      "es": "Tamaño de Escuadrón I",
-      "en": "Squad Size I"
+      "es": "Tamaño de escuadrón i",
+      "en": "Squad size i"
     },
     "type": "upgrade",
     "requirements": [
       "guerrilla_tactics"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -594,67 +1071,129 @@
   {
     "id": "squad_size_2",
     "name": {
-      "es": "Tamaño de Escuadrón II",
-      "en": "Squad Size II"
+      "es": "Tamaño de escuadrón ii",
+      "en": "Squad size ii"
     },
     "type": "upgrade",
     "requirements": [
       "squad_size_1"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "mag_rifle",
+    "id": "magnetic_rifle",
     "name": {
-      "es": "Rifle Magnético",
-      "en": "Mag Rifle"
+      "es": "Rifle magnético",
+      "en": "Magnetic rifle (once)"
     },
     "type": "engineering",
     "requirements": [
       "magnetic_weapons"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 200
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 30
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 125
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "mag_cannon",
+    "id": "magnetic_cannon",
     "name": {
-      "es": "Cañón Magnético",
-      "en": "Mag Cannon"
+      "es": "Cañón magnético",
+      "en": "Magnetic cannon (once)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "gauss_weapons"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 150
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 25
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 150
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "shard_gun",
+    "name": {
+      "es": "Escopeta magnética",
+      "en": "Shard gun (once)"
     },
     "type": "engineering",
     "requirements": [
       "magnetic_weapons"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
-    },
-    "completed": false,
-    "isExpansion": false
-  },
-  {
-    "id": "mag_shotgun",
-    "name": {
-      "es": "Escopeta Magnética",
-      "en": "Mag Shotgun"
-    },
-    "type": "engineering",
-    "requirements": [
-      "magnetic_weapons"
-    ],
-    "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 75
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 15
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 75
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        }
+      ]
     },
     "completed": false,
     "isExpansion": false
@@ -662,16 +1201,16 @@
   {
     "id": "predator_armor",
     "name": {
-      "es": "Armadura Depredadora",
-      "en": "Predator Armor"
+      "es": "Armadura depredadora",
+      "en": "Predator armor"
     },
     "type": "engineering",
     "requirements": [
       "plated_armor"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -679,16 +1218,16 @@
   {
     "id": "wraith_armor",
     "name": {
-      "es": "Armadura Espectral",
-      "en": "Wraith Armor"
+      "es": "Armadura espectral",
+      "en": "Wraith armor"
     },
     "type": "engineering",
     "requirements": [
       "powered_armor"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -696,16 +1235,16 @@
   {
     "id": "war_armor",
     "name": {
-      "es": "Armadura de Guerra",
-      "en": "W.A.R. Armor"
+      "es": "Armadura de guerra",
+      "en": "W.a.r. armor"
     },
     "type": "engineering",
     "requirements": [
       "powered_armor"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -713,16 +1252,16 @@
   {
     "id": "spider_suit",
     "name": {
-      "es": "Traje Araña",
-      "en": "Spider Suit"
+      "es": "Traje araña",
+      "en": "Spider suit"
     },
     "type": "proving_ground",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -731,15 +1270,15 @@
     "id": "exo_suit",
     "name": {
       "es": "Exotraje",
-      "en": "E.X.O. Suit"
+      "en": "E.x.o. suit"
     },
     "type": "proving_ground",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -747,16 +1286,16 @@
   {
     "id": "experimental_grenade",
     "name": {
-      "es": "Granada Experimental",
-      "en": "Experimental Grenade"
+      "es": "Granada experimental",
+      "en": "Experimental grenade"
     },
     "type": "experimental",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -764,16 +1303,16 @@
   {
     "id": "experimental_ammo",
     "name": {
-      "es": "Munición Experimental",
-      "en": "Experimental Ammo"
+      "es": "Munición experimental",
+      "en": "Experimental ammo"
     },
     "type": "experimental",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -781,16 +1320,16 @@
   {
     "id": "experimental_armor",
     "name": {
-      "es": "Armadura Experimental",
-      "en": "Experimental Armor"
+      "es": "Armadura experimental",
+      "en": "Experimental armor"
     },
     "type": "experimental",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -798,16 +1337,16 @@
   {
     "id": "experimental_weapon",
     "name": {
-      "es": "Arma Experimental",
-      "en": "Experimental Weapon"
+      "es": "Arma experimental",
+      "en": "Experimental weapon"
     },
     "type": "experimental",
     "requirements": [
       "proving_ground"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -815,16 +1354,16 @@
   {
     "id": "blacksite_vial",
     "name": {
-      "es": "Vial del Sitio Negro",
-      "en": "Blacksite Vial"
+      "es": "Vial del sitio negro",
+      "en": "Blacksite vial"
     },
     "type": "research",
     "requirements": [
       "shadow_chamber"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -832,16 +1371,16 @@
   {
     "id": "codex_brain",
     "name": {
-      "es": "Cerebro de Códex",
-      "en": "Codex Brain"
+      "es": "Cerebro de códex",
+      "en": "Codex brain"
     },
     "type": "research",
     "requirements": [
       "shadow_chamber"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -849,16 +1388,16 @@
   {
     "id": "psionic_gate",
     "name": {
-      "es": "Portal Psiónico",
-      "en": "Psionic Gate"
+      "es": "Portal psiónico",
+      "en": "Psionic gate"
     },
     "type": "research",
     "requirements": [
       "shadow_chamber"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": []
     },
     "completed": false,
     "isExpansion": false
@@ -866,78 +1405,576 @@
   {
     "id": "avatar_autopsy",
     "name": {
-      "es": "Autopsia de Avatar",
-      "en": "Avatar Autopsy"
+      "es": "Autopsia de avatar",
+      "en": "Avatar autopsy"
     },
-    "type": "research",
+    "type": "autopsy",
     "requirements": [
       "shadow_chamber"
     ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [],
+      "other": [],
+      "instantAutopsyCost": {
+        "rookie": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "veteran": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "commander": {
+          "type": "sectoid",
+          "amount": 1
+        },
+        "legend": {
+          "type": "sectoid",
+          "amount": 1
+        }
+      }
     },
     "completed": false,
     "isExpansion": false
   },
   {
-    "id": "experimental_weapons_dlc",
+    "id": "power_relay",
     "name": {
-      "es": "Armas Experimentales",
-      "en": "Experimental Weapons"
+      "es": "Relé de energía (1 ing)",
+      "en": "Power relay (1 eng)"
     },
-    "type": "research",
+    "type": "construction",
     "requirements": [],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 100
+        },
+        {
+          "type": "power",
+          "amount": 3
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 80
+        },
+        {
+          "type": "power",
+          "amount": 3
+        }
+      ]
     },
     "completed": false,
-    "isExpansion": true
+    "isExpansion": false
   },
   {
-    "id": "assassin_weapons",
+    "id": "power_conduit",
     "name": {
-      "es": "Armas del Asesino",
-      "en": "Assassin Weapons"
+      "es": "Power_conduit",
+      "en": "Power conduit (1 eng)"
     },
-    "type": "research",
-    "requirements": [],
+    "type": "upgrade",
+    "requirements": [
+      "power_relay"
+    ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 100
+        },
+        {
+          "type": "power",
+          "amount": 2
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 80
+        },
+        {
+          "type": "power",
+          "amount": 2
+        }
+      ]
     },
     "completed": false,
-    "isExpansion": true
+    "isExpansion": false
   },
   {
-    "id": "hunter_weapons",
+    "id": "elerium_conduit",
     "name": {
-      "es": "Armas del Cazador",
-      "en": "Hunter Weapons"
+      "es": "Elerium_conduit",
+      "en": "Elerium conduit"
     },
-    "type": "research",
-    "requirements": [],
+    "type": "upgrade",
+    "requirements": [
+      "elerium",
+      "power_conduit"
+    ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 300
+        },
+        {
+          "type": "power",
+          "amount": 6
+        },
+        {
+          "type": "elerium",
+          "amount": 35
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 150
+        },
+        {
+          "type": "power",
+          "amount": 6
+        },
+        {
+          "type": "elerium",
+          "amount": 20
+        }
+      ]
     },
     "completed": false,
-    "isExpansion": true
+    "isExpansion": false
   },
   {
-    "id": "warlock_weapons",
+    "id": "magnetic_pistol",
     "name": {
-      "es": "Armas del Brujo",
-      "en": "Warlock Weapons"
+      "es": "Magnetic_pistol",
+      "en": "Magnetic pistol (once)"
     },
-    "type": "research",
-    "requirements": [],
+    "type": "engineering",
+    "requirements": [
+      "magnetic_weapons"
+    ],
     "cost": {
-      "legendary": 0,
-      "normal": 0
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 70
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 60
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        }
+      ]
     },
     "completed": false,
-    "isExpansion": true
+    "isExpansion": false
+  },
+  {
+    "id": "enhanced_shadowkeeper",
+    "name": {
+      "es": "Enhanced_shadowkeeper",
+      "en": "Enhanced shadowkeeper (unique)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "magnetic_weapons"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 60
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 45
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "magnetic_bolt_caster",
+    "name": {
+      "es": "Magnetic_bolt_caster",
+      "en": "Magnetic bolt caster (unique)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "magnetic_weapons"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 90
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 1
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 60
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        },
+        {
+          "type": "engineers",
+          "amount": 1
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "weapon_upgrades",
+    "name": {
+      "es": "Weapon_upgrades",
+      "en": "Weapon upgrades"
+    },
+    "type": "other",
+    "requirements": [
+      "modular_weapons"
+    ],
+    "cost": {
+      "legend": [],
+      "other": []
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "gauss_rifle",
+    "name": {
+      "es": "Gauss_rifle",
+      "en": "Gauss rifle (once)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "gauss_weapons"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 175
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 25
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 150
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "powered_shadowkeeper",
+    "name": {
+      "es": "Powered_shadowkeeper",
+      "en": "Powered shadowkeeper (unique)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 125
+        },
+        {
+          "type": "elerium",
+          "amount": 20
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 100
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 5
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_bolt_caster",
+    "name": {
+      "es": "Plasma_bolt_caster",
+      "en": "Plasma bolt caster (unique)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "plasma_rifle"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 180
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 25
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 125
+        },
+        {
+          "type": "elerium",
+          "amount": 5
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 15
+        },
+        {
+          "type": "engineers",
+          "amount": 2
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "beam_cannon_weapon",
+    "name": {
+      "es": "beam_cannon_weapon",
+      "en": "Beam cannon weapon (once)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "beam_cannon"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 400
+        },
+        {
+          "type": "elerium",
+          "amount": 40
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 60
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 250
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 20
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "plasma_lance_weapon",
+    "name": {
+      "es": "plasma_lance_weapon",
+      "en": "Plasma lance weapon (once)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "plasma_lance"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 500
+        },
+        {
+          "type": "elerium",
+          "amount": 60
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 50
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 300
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 20
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
+  },
+  {
+    "id": "storm_gun_weapon",
+    "name": {
+      "es": "storm_gun_weapon",
+      "en": "Storm gun  weapon (once)"
+    },
+    "type": "engineering",
+    "requirements": [
+      "storm_gun"
+    ],
+    "cost": {
+      "legend": [
+        {
+          "type": "supplies",
+          "amount": 200
+        },
+        {
+          "type": "elerium",
+          "amount": 40
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 40
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ],
+      "other": [
+        {
+          "type": "supplies",
+          "amount": 140
+        },
+        {
+          "type": "elerium",
+          "amount": 10
+        },
+        {
+          "type": "alien_alloys",
+          "amount": 10
+        },
+        {
+          "type": "engineers",
+          "amount": 4
+        }
+      ]
+    },
+    "completed": false,
+    "isExpansion": false
   }
 ]
